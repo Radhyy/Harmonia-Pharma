@@ -1,0 +1,456 @@
+/* About Page Specific Styles */
+
+/* Page Header with Background Image */
+.page-header {
+    background: url('../assets/cover_w1920_h598_tw5760_th1798_x10_y1115_lab_bertiga.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: 70px;
+}
+
+.header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(0, 102, 204, 0.85), rgba(0, 73, 153, 0.85));
+    z-index: 1;
+}
+
+.header-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+}
+
+.header-content h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    margin: 0 0 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 1.1rem;
+}
+
+.breadcrumb a {
+    color: white;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+.breadcrumb a:hover {
+    opacity: 0.8;
+}
+
+.breadcrumb span {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Main Content Layout */
+.about-content {
+    padding: 60px 0;
+    background: #f8f9fa;
+}
+
+.content-layout {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* Sidebar Navigation */
+.sidebar {
+    flex: 0 0 280px;
+    background: #0066cc;
+    border-radius: 10px;
+    padding: 0;
+    top: 90px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-title {
+    background: #004999;
+    color: white;
+    padding: 20px 25px;
+    margin: 0;
+    border-radius: 10px 10px 0 0;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-menu li {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-menu li:last-child {
+    border-bottom: none;
+}
+
+.sidebar-menu a {
+    display: block;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+    position: relative;
+}
+
+.sidebar-menu a::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: white;
+    transform: scaleY(0);
+    transition: transform 0.3s ease;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+    background: rgba(255, 255, 255, 0.1);
+    padding-left: 30px;
+}
+
+.sidebar-menu a:hover::before,
+.sidebar-menu a.active::before {
+    transform: scaleY(1);
+}
+
+/* Main Content Area */
+.main-content {
+    flex: 1;
+    background: white;
+    border-radius: 10px;
+    padding: 50px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    min-width: 1;
+    overflow: hidden;
+}
+
+.content-section {
+    margin-bottom: 50px;
+}
+
+.content-section:last-child {
+    margin-bottom: 0;
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ff6b35;
+    margin: 0 0 30px;
+    padding-bottom: 15px;
+    border-bottom: 3px solid #ff6b35;
+    display: inline-block;
+}
+
+.content-text {
+    margin-bottom: 30px;
+}
+
+.content-text p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.highlight-text {
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: #2c3e50;
+    background: #f0f7ff;
+    padding: 20px;
+    border-left: 4px solid #0066cc;
+    border-radius: 5px;
+    margin-bottom: 25px;
+}
+
+.content-image {
+    margin: 40px 0;
+    text-align: center;
+}
+
+.content-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Stats Section */
+.stats-section {
+    margin: 50px 0;
+    padding: 35px;
+    background: linear-gradient(135deg, #0066cc, #004999);
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0, 102, 204, 0.3);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 100%;
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px 15px;
+    border-radius: 10px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.stat-card:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateY(-5px);
+}
+
+.stat-icon {
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.stat-info h3 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: white;
+    margin: 0 0 8px;
+    line-height: 1.2;
+}
+
+.stat-info p {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* Vision Mission Grid */
+.vision-mission-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.vm-card {
+    background: #f8f9fa;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.vm-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 102, 204, 0.15);
+}
+
+.vm-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #0066cc, #004999);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.vm-icon i {
+    font-size: 30px;
+    color: white;
+}
+
+.vm-card h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin: 0 0 20px;
+}
+
+.vm-card p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #555;
+    margin: 0;
+}
+
+.vm-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.vm-card ul li {
+    padding: 10px 0 10px 30px;
+    position: relative;
+    font-size: 1.05rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+.vm-card ul li::before {
+    content: '\f00c';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    color: #0066cc;
+    font-size: 14px;
+}
+
+/* Active Link in Navbar */
+.nav-links a.active {
+    color: #3498db;
+    position: relative;
+}
+
+.nav-links a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #3498db;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .content-layout {
+        gap: 30px;
+    }
+    
+    .main-content {
+        padding: 40px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .stat-card {
+        padding: 20px 12px;
+        min-height: 160px;
+    }
+    
+    .stat-icon {
+        font-size: 2.2rem;
+    }
+    
+    .stat-info h3 {
+        font-size: 1.2rem;
+    }
+    
+    .stat-info p {
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 992px) {
+    .content-layout {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        flex: 0 0 auto;
+        width: 100%;
+        position: static;
+    }
+    
+    .header-content h1 {
+        font-size: 3rem;
+    }
+    
+    .vision-mission-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        height: 300px;
+    }
+    
+    .header-content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .main-content {
+        padding: 30px 25px;
+    }
+    
+    .section-title {
+        font-size: 1.6rem;
+    }
+    
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .sidebar-menu a {
+        font-size: 0.9rem;
+        padding: 12px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-header {
+        height: 250px;
+    }
+    
+    .header-content h1 {
+        font-size: 2rem;
+    }
+    
+    .breadcrumb {
+        font-size: 0.95rem;
+    }
+    
+    .main-content {
+        padding: 25px 20px;
+    }
+    
+    .content-text p,
+    .highlight-text {
+        font-size: 1rem;
+    }
+}
