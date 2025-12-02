@@ -867,6 +867,10 @@ body {
     margin-bottom: 60px;
 }
 
+.org-level-simple.level-vp {
+    margin-bottom: 50px;
+}
+
 .org-card-simple {
     background: white;
     border-radius: 15px;
@@ -910,8 +914,20 @@ body {
     box-shadow: 0 15px 40px rgba(0, 102, 204, 0.25);
 }
 
+.org-card-simple.vp-card {
+    background: linear-gradient(135deg, #28a745, #1e7e34);
+    color: white;
+    min-width: 250px;
+    padding: 35px 25px;
+    box-shadow: 0 12px 35px rgba(40, 167, 69, 0.2);
+}
+
 .org-card-simple.ceo-card::before {
     background: linear-gradient(90deg, #ff6b35, #ffa500);
+}
+
+.org-card-simple.vp-card::before {
+    background: linear-gradient(90deg, #28a745, #20c997);
 }
 
 .org-card-simple.support-card {
@@ -944,8 +960,19 @@ body {
     backdrop-filter: blur(10px);
 }
 
+.org-card-simple.vp-card .org-icon-simple {
+    background: rgba(255, 255, 255, 0.15);
+    width: 75px;
+    height: 75px;
+    backdrop-filter: blur(10px);
+}
+
 .org-card-simple.ceo-card:hover .org-icon-simple {
     background: rgba(255, 107, 53, 0.2);
+}
+
+.org-card-simple.vp-card:hover .org-icon-simple {
+    background: rgba(32, 201, 151, 0.2);
 }
 
 .org-icon-simple i {
@@ -961,6 +988,11 @@ body {
 .org-card-simple.ceo-card .org-icon-simple i {
     color: white;
     font-size: 36px;
+}
+
+.org-card-simple.vp-card .org-icon-simple i {
+    color: white;
+    font-size: 34px;
 }
 
 .org-card-simple h3 {

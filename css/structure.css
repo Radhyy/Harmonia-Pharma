@@ -188,8 +188,22 @@
     min-width: 280px;
 }
 
+.vp-box {
+    background: linear-gradient(135deg, #28a745, #1e7e34);
+    color: white;
+    border: none;
+    padding: 25px;
+    min-width: 240px;
+}
+
 .ceo-box h3 {
     font-size: 1.4rem;
+    margin: 15px 0 5px;
+    color: white;
+}
+
+.vp-box h3 {
+    font-size: 1.3rem;
     margin: 15px 0 5px;
     color: white;
 }
@@ -197,6 +211,11 @@
 .ceo-box p {
     color: rgba(255, 255, 255, 0.9);
     font-size: 1rem;
+}
+
+.vp-box p {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.95rem;
 }
 
 .org-icon {
@@ -214,6 +233,12 @@
     background: rgba(255, 255, 255, 0.2);
     width: 70px;
     height: 70px;
+}
+
+.vp-box .org-icon {
+    background: rgba(255, 255, 255, 0.2);
+    width: 65px;
+    height: 65px;
 }
 
 .org-icon i {
@@ -278,6 +303,11 @@
     background: linear-gradient(135deg, #f8f9fa, #e8f4fd);
 }
 
+.vp-card {
+    grid-column: 1 / -1;
+    background: linear-gradient(135deg, #f8fef9, #e8f5e8);
+}
+
 .dept-header {
     display: flex;
     align-items: center;
@@ -289,6 +319,10 @@
 
 .ceo-card .dept-header {
     background: linear-gradient(135deg, #ff6b35, #e85d24);
+}
+
+.vp-card .dept-header {
+    background: linear-gradient(135deg, #28a745, #1e7e34);
 }
 
 .dept-header .dept-icon {

@@ -227,13 +227,13 @@
 
 .hero-wave {
     position: absolute;
-    bottom: 0;
+    bottom: -2px;
     left: 0;
     width: 100%;
     overflow: hidden;
     line-height: 0;
-        transform: rotate(180deg);
-
+    transform: rotate(180deg);
+    z-index: 2;
 }
 
 .hero-wave svg {
@@ -901,6 +901,15 @@
     .csr-hero {
         min-height: 380px;
         padding: 120px 0 80px;
+        padding-bottom: 60px;
+    }
+
+    .hero-wave {
+        bottom: -1px;
+    }
+
+    .hero-wave svg {
+        height: -60px;
     }
 
     .csr-hero h1 {
@@ -967,6 +976,11 @@
     .csr-hero {
         min-height: 350px;
         padding: 100px 0 70px;
+        padding-bottom: 50px;
+    }
+
+    .hero-wave svg {
+        height: 50px;
     }
 
     .csr-hero h1 {
@@ -1019,6 +1033,15 @@
     .csr-hero {
         min-height: 320px;
         padding: 90px 0 60px;
+        padding-bottom: 45px;
+    }
+
+    .hero-wave {
+        bottom: 0;
+    }
+
+    .hero-wave svg {
+        height: 45px;
     }
 
     .csr-hero h1 {
